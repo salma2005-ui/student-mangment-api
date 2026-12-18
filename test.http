@@ -1,0 +1,16 @@
+### Get all students
+GET http://localhost:3000/api/students
+
+### Get one student
+GET http://localhost:3000/api/students/1
+
+### Add new student
+POST http://localhost:3000/api/students
+Content-Type: application/json
+
+{
+  "name": "Laila",
+  "email": "laila@gmail.com",
+  "age": 19,
+  "department": "Business"
+}
